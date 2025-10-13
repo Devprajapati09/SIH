@@ -1,10 +1,26 @@
-import React from "react";
-import Login from "./pages/Login"; // make sure the path matches your file
+import React, { useState } from 'react';
+import './App.css';
+import Home from './pages/Home';
+import Login from './pages/Login';
 
 function App() {
+  const [currentPage, setCurrentPage] = useState('home');
+
+  const handleLoginClick = () => {
+    setCurrentPage('login');
+  };
+
+  const handleBackToHome = () => {
+    setCurrentPage('home');
+  };
+
   return (
-    <div>
-      <Login />
+    <div className="App">
+      {currentPage === 'home' ? (
+        <Home onLoginClick={handleLoginClick} />
+      ) : (
+        <Login onBack={handleBackToHome} />
+      )}
     </div>
   );
 }

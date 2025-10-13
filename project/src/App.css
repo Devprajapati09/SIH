@@ -1,6 +1,9 @@
 .App {
   text-align: center;
+  min-height: 100vh;
 }
+
+/* Any additional app-wide styles can go here */
 
 .App-logo {
   height: 40vmin;
