@@ -1,2 +1,0 @@
-# SIH
-my first repo
