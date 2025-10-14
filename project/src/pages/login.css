@@ -3,35 +3,43 @@
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: linear-gradient(120deg, #667eea, #764ba2);
+  background: linear-gradient(120deg, #a6c0fe, #f68084);
+  padding: 20px;
 }
 
 .login-card {
   background: white;
   padding: 2rem 3rem;
   border-radius: 12px;
-  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
-  width: 360px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
 }
 
-.login-title {
-  text-align: center;
-  margin-bottom: 2rem;
-  color: #1e1e2f;
+.section-title {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 3px;
 }
 
 .input-group {
-  margin-bottom: 1.2rem;
+  margin-bottom: 1rem;
 }
 
 .input-group label {
   display: block;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.3rem;
   color: #555;
   font-weight: 500;
 }
 
-.input-group input {
+.input-group input,
+.input-group select {
   width: 100%;
   padding: 0.6rem;
   border-radius: 8px;
@@ -40,26 +48,45 @@
 
 .login-button {
   width: 100%;
-  background-color: #1e1e2f;
+  padding: 0.8rem;
+  background-color: #007bff;
   color: white;
   border: none;
-  padding: 0.7rem;
   border-radius: 8px;
   cursor: pointer;
-  font-weight: 500;
-  transition: 0.3s;
+  font-size: 1rem;
 }
 
 .login-button:hover {
-  background-color: #00aaff;
+  background-color: #005bb5;
+}
+
+.toggle-text {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.toggle-link {
+  color: #00aaff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.toggle-link:hover {
+  color: #008fcc;
 }
 
 .back-button {
-  width: 100%;
-  margin-top: 0.8rem;
-  background: none;
+  margin-top: 10px;
+  background: #eee;
   border: none;
-  color: #555;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
   cursor: pointer;
-  font-weight: 500;
+}
+
+.back-button:hover {
+  background: #ddd;
 }
