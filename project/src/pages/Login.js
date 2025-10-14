@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import "./login.css"; // optional if you use your own CSS
+import "./login.css";
 
-const Login = () => {
+const Login = ({ onBackClick }) => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
@@ -38,9 +38,12 @@ const Login = () => {
           </div>
 
           <button type="submit" className="login-button">
-            Login button
+            Login
           </button>
         </form>
+        <button onClick={onBackClick} className="back-button">
+          ← Back
+        </button>
       </div>
     </div>
   );

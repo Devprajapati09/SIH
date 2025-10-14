@@ -1,28 +1,19 @@
 import React, { useState } from 'react';
-import './App.css';
 import Home from './pages/Home';
 import Login from './pages/Login';
 
-function App() {
-  const [currentPage, setCurrentPage] = useState('home');
-
-  const handleLoginClick = () => {
-    setCurrentPage('login');
-  };
-
-  const handleBackToHome = () => {
-    setCurrentPage('home');
-  };
+const App = () => {
+  const [showLogin, setShowLogin] = useState(false);
 
   return (
-    <div className="App">
-      {currentPage === 'home' ? (
-        <Home onLoginClick={handleLoginClick} />
+    <>
+      {showLogin ? (
+        <Login onBackClick={() => setShowLogin(false)} />
       ) : (
-        <Login onBack={handleBackToHome} />
+        <Home onLoginClick={() => setShowLogin(true)} />
       )}
-    </div>
+    </>
   );
-}
+};
 
 export default App;
